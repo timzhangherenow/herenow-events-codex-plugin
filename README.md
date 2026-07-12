@@ -10,9 +10,9 @@ Add the public HereNow.events marketplace:
 codex plugin marketplace add timzhangherenow/herenow-events-codex-plugin --ref main
 ```
 
-Then restart the ChatGPT desktop app, open **Plugins**, select **HereNow.events**, and choose **Install**. When prompted, connect your HereNow.events account in the browser.
+Open a new Codex task after running the command. HereNow.events installs automatically, while your existing tasks can stay open. The first time you ask Codex to use HereNow.events, choose **Connect**, sign in in your browser, and approve access.
 
-No API token, local server, or HereNow.events source checkout is required.
+No API token, local server, or HereNow.events source checkout is required. A restart is only a fallback for older desktop builds that do not refresh the marketplace immediately; it is not part of the normal installation flow.
 
 ## Included capabilities
 
