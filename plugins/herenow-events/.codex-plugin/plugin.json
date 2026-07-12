@@ -1,0 +1,46 @@
+{
+  "name": "herenow-events",
+  "version": "0.2.1",
+  "description": "Create and manage HereNow.events activities from Codex through a secure OAuth connection.",
+  "author": {
+    "name": "HereNow.events",
+    "email": "support@herenow.events",
+    "url": "https://herenow.events"
+  },
+  "homepage": "https://herenow.events/codex",
+  "repository": "https://github.com/timzhangherenow/herenow-events-codex-plugin",
+  "license": "MIT",
+  "keywords": [
+    "events",
+    "event-management",
+    "registrations",
+    "herenow",
+    "herenow-events",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "HereNow.events",
+    "shortDescription": "Create and manage events from Codex",
+    "longDescription": "Connect your HereNow.events account with OAuth, turn an event idea into a draft, review and update details, publish with explicit confirmation, inspect owned events, and view attendee registrations with privacy-aware defaults.",
+    "developerName": "HereNow.events",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://herenow.events/codex",
+    "privacyPolicyURL": "https://herenow.events/privacy",
+    "termsOfServiceURL": "https://herenow.events/terms",
+    "defaultPrompt": [
+      "Turn my event idea into a HereNow.events draft",
+      "Show my upcoming events on HereNow.events",
+      "Review an event and help me publish it"
+    ],
+    "brandColor": "#FF6B3D",
+    "composerIcon": "./assets/herenow-sunflower-icon.png",
+    "logo": "./assets/herenow-sunflower-icon.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

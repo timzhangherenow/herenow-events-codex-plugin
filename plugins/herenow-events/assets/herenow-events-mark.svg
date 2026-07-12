@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="HereNow.events sunflower">
+  <rect width="64" height="64" rx="16" fill="#FFF7F0"/>
+  <g transform="translate(32 29)">
+    <g fill="#FFB21A">
+      <ellipse cx="0" cy="-20" rx="5.8" ry="12.5"/>
+      <ellipse cx="0" cy="-20" rx="5.8" ry="12.5" transform="rotate(40)"/>
+      <ellipse cx="0" cy="-20" rx="5.8" ry="12.5" transform="rotate(80)"/>
+      <ellipse cx="0" cy="-20" rx="5.8" ry="12.5" transform="rotate(120)"/>
+      <ellipse cx="0" cy="-20" rx="5.8" ry="12.5" transform="rotate(160)"/>
+      <ellipse cx="0" cy="-20" rx="5.8" ry="12.5" transform="rotate(200)"/>
+      <ellipse cx="0" cy="-20" rx="5.8" ry="12.5" transform="rotate(240)"/>
+      <ellipse cx="0" cy="-20" rx="5.8" ry="12.5" transform="rotate(280)"/>
+      <ellipse cx="0" cy="-20" rx="5.8" ry="12.5" transform="rotate(320)"/>
+    </g>
+    <circle r="14.5" fill="#FFC23D"/>
+    <g fill="#F28A12">
+      <circle cx="-5.5" cy="-5.5" r="1.6"/>
+      <circle cx="2" cy="-7" r="1.5"/>
+      <circle cx="7" cy="-2.5" r="1.7"/>
+      <circle cx="-8" cy="1.5" r="1.5"/>
+      <circle cx="-1" cy="2" r="1.6"/>
+      <circle cx="5" cy="5.5" r="1.4"/>
+      <circle cx="-4" cy="8" r="1.7"/>
+    </g>
+  </g>
+  <path d="M32 42c0 6-1 11-4 16" fill="none" stroke="#12B857" stroke-width="4" stroke-linecap="round"/>
+  <path d="M28 54c-7-1-12-5-16-11 8-2 14 0 19 7" fill="#22C55E"/>
+  <path d="M36 53c6-4 12-5 20-2-5 6-11 9-18 9" fill="#22C55E"/>
+</svg>

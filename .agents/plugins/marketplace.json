@@ -1,0 +1,20 @@
+{
+  "name": "herenow-events",
+  "interface": {
+    "displayName": "HereNow.events"
+  },
+  "plugins": [
+    {
+      "name": "herenow-events",
+      "source": {
+        "source": "local",
+        "path": "./plugins/herenow-events"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

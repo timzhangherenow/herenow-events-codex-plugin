@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "herenow-events": {
+      "type": "http",
+      "url": "https://mcp.herenow.events/mcp",
+      "oauth_resource": "https://mcp.herenow.events/mcp",
+      "note": "Connects to your HereNow.events account with OAuth. Agent Tokens remain available separately for CLI and unattended automation."
+    }
+  }
+}

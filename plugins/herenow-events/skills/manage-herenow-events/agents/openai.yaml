@@ -1,0 +1,14 @@
+interface:
+  display_name: "Manage Events on HereNow.events"
+  short_description: "Create, update, publish, and inspect events on HereNow.events"
+  default_prompt: "Use $manage-herenow-events to turn my idea into a HereNow.events event draft."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "herenow-events"
+      description: "HereNow.events event management tools"
+      transport: "streamable_http"
+
+policy:
+  allow_implicit_invocation: true
