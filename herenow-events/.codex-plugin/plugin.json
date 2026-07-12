@@ -1,6 +1,6 @@
 {
   "name": "herenow-events",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Create and manage HereNow.events activities from Codex through a secure OAuth connection.",
   "author": {
     "name": "HereNow.events",

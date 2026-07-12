@@ -8,7 +8,7 @@
       "name": "herenow-events",
       "source": {
         "source": "local",
-        "path": "./plugins/herenow-events"
+        "path": "./herenow-events"
       },
       "policy": {
         "installation": "AVAILABLE",
