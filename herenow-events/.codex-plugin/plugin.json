@@ -1,6 +1,6 @@
 {
   "name": "herenow-events",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Create and manage HereNow.events activities from Codex through a secure OAuth connection.",
   "author": {
     "name": "HereNow.events",
@@ -39,8 +39,8 @@
       "Review an event and help me publish it"
     ],
     "brandColor": "#FF6B3D",
-    "composerIcon": "./assets/herenow-sunflower-icon.png",
-    "logo": "./assets/herenow-sunflower-icon.png"
+    "composerIcon": "./assets/composer-icon.png",
+    "logo": "./assets/logo.png"
   },
   "mcpServers": "./.mcp.json"
 }
